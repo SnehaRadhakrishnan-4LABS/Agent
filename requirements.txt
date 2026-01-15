@@ -1,0 +1,6 @@
+watchdog==3.0.0
+requests==2.31.0
+pyinstaller==6.0.0
+pywin32==306       # For Windows services
+cryptography==41.0.7  # For secure token encryption
+psutil==5.9.6      # For process management during uninstall
